@@ -1,6 +1,6 @@
 {
   "name": "gramix-api",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Node.js client for the Gramix reseller API",
   "type": "module",
   "main": "./dist/index.js",
@@ -32,7 +32,7 @@
     "verify": "npm run format:check && npm run check && npm test && npm run verify:package"
   },
   "devDependencies": {
-    "prettier": "3.9.6",
+    "prettier": "3.10.3",
     "typescript": "^7.0.2"
   },
   "keywords": [
