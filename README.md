@@ -11,7 +11,7 @@ the ESM package includes compiled JavaScript and generated type declarations.
 npm install gramix-api
 ```
 
-Before the first npm release, build and install from a local clone of the
+Alternatively, build and install from a local clone of the
 [standalone repository](https://github.com/gramix-io/gramix-node-sdk):
 
 ```bash
@@ -234,6 +234,14 @@ Allowed values are integers from 1 to 2,147,483,647 ms. Individual methods accep
 an `AbortSignal` in their options argument. A custom `fetch` must honor the
 provided signal and `redirect: "error"`. Redirects are rejected to avoid
 forwarding credentials or replaying purchases at another destination.
+
+## Runtime security
+
+The SDK relies on Node.js for TLS certificate verification. Keep Node.js on the
+latest security release of your version line. Use at least 22.23.4 or 24.22.1:
+older releases may trust the eMudhra intermediate certificates
+[compromised in October 2026](https://emudhra.we-have-a-problem.com), which lets
+an attacker on the network intercept requests and the API key.
 
 ## Development
 
